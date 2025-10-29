@@ -1,0 +1,2 @@
+com\municipalidad\service_gateway\ServiceGatewayApplication.class
+com\municipalidad\service_gateway\filter\JwtAuthenticationFilter.class
